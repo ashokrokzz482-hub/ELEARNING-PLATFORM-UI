@@ -34,10 +34,15 @@ This project helped in understanding several important front-end development con
 ## TOOLS AND TECHNOLOGIES USED
 
 HTML5
+
 CSS3
+
 JavaScript
+
 VS Code
+
 Git
+
 GitHub
 
 ## OUTPUT:
