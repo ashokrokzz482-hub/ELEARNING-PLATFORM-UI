@@ -42,3 +42,7 @@ GitHub
 
 ## OUTPUT:
 
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/87c701c4-e0e8-43e7-a197-3668dc6f6f47" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/717b67aa-317f-45b0-8f2b-d315dd85c257" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/43638b6a-3cd3-4997-9550-e2a867e1b44f" />
+<img width="1920" height="1080" alt="Image" src="https://github.com/user-attachments/assets/efa45c23-1f41-44d0-86d5-88d0cfd6dc0e" />
