@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Courses</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <h1>Available Courses</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="progress.html">Progress</a>
+    </nav>
+  </header>
+
+  <section class="course-container">
+
+    <div class="course-card">
+      <img src="https://images.unsplash.com/photo-1515879218367-8466d910aaa4?q=80&w=1200&auto=format&fit=crop" alt="Web Development">
+      <h2>Web Development</h2>
+      <p>Learn HTML, CSS, JavaScript, and responsive design.</p>
+      <button onclick="watchVideo('https://www.youtube.com/embed/qz0aGYrrlhU')">Watch Intro</button>
+    </div>
+
+    <div class="course-card">
+      <img src="https://images.unsplash.com/photo-1526379095098-d400fd0bf935?q=80&w=1200&auto=format&fit=crop" alt="Python Programming">
+      <h2>Python Programming</h2>
+      <p>Master Python basics and build real-world applications.</p>
+      <button onclick="watchVideo('https://www.youtube.com/embed/_uQrJ0TkZlc')">Watch Intro</button>
+    </div>
+
+    <div class="course-card">
+      <img src="https://images.unsplash.com/photo-1555949963-aa79dcee981c?q=80&w=1200&auto=format&fit=crop" alt="UI UX Design">
+      <h2>UI/UX Design</h2>
+      <p>Design beautiful and user-friendly digital experiences.</p>
+      <button onclick="watchVideo('https://www.youtube.com/embed/c9Wg6Cb_YlU')">Watch Intro</button>
+    </div>
+
+  </section>
+
+  <div class="video-popup" id="videoPopup">
+    <div class="video-box">
+      <span onclick="closeVideo()" class="close-btn">&times;</span>
+      <iframe id="videoFrame" width="100%" height="350" src="" frameborder="0" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
